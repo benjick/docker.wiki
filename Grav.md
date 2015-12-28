@@ -2,7 +2,7 @@
 
 * Do this with Alpine instead (smaller images)
 * Use PHP-FPM
-* Files not getting updated on build, i.e. when pulling latest image and starting the container again, data is not updated. Probably related to the volume here: https://github.com/benjick/docker/blob/2d08d0939fba2155c8557cea913c04fc19b173a5/grav/Dockerfile#L23 Does we need to persist this? If it's gone for some reason it will just be reinstalled anyway.
+* Files not getting updated on build, i.e. when pulling latest image and starting the container again, data is not updated. Probably related to the volume here: https://github.com/benjick/docker/blob/2d08d0939fba2155c8557cea913c04fc19b173a5/grav/Dockerfile#L23 Do we need to persist this? If it's gone for some reason it will just be reinstalled anyway.
 
 ### How do I run commands?
 
